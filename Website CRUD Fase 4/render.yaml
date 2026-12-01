@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: kedai-amak-paris
+    runtime: docker
+    plan: free
+    healthCheckPath: /index.php
+    envVars:
+      - key: DATABASE_URL
+        sync: false

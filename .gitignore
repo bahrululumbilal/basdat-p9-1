@@ -1,0 +1,20 @@
+# Konfigurasi lokal dan rahasia
+.env
+.env.*
+!.env.example
+
+# Metadata Git (termasuk repo bersarang)
+.git/
+**/.git/
+
+# Log, cache, dan file sementara
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE / editor
+.vscode/
+.idea/

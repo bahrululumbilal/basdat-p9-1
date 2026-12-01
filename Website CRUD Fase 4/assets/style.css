@@ -1,0 +1,172 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    background: #f7f4f5;
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #7b1f2e;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 40px;
+}
+
+.section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(123,31,46,0.10);
+}
+
+h2 {
+    color: #7b1f2e;
+    border-bottom: 2px solid #edd9de;
+    padding-bottom: 12px;
+}
+
+h3 {
+    margin-top: 25px;
+    color: #444;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 15px;
+    margin-bottom: 25px;
+    background: white;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background: #f6e8eb;
+    color: #7b1f2e;
+}
+
+tr:nth-child(even) {
+    background: #fbf8f9;
+}
+
+input, select {
+    padding: 10px;
+    margin: 5px 3px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: #9c2233;
+    color: white;
+    margin: 3px;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.delete-btn {
+    background: #d94343;
+}
+
+.edit-btn {
+    background: #d99a27;
+}
+
+.message {
+    padding: 12px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.success {
+    background: #e0f5e8;
+    color: #16723b;
+}
+
+.error {
+    background: #fde5e5;
+    color: #b42323;
+}
+
+.form-box {
+    margin-bottom: 25px;
+}
+
+.status {
+    font-weight: bold;
+}
+
+.ringkasan {
+    width: auto;
+}
+
+.stat-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.stat {
+    background: #f9e9ed;
+    border: 1px solid #edccd3;
+    border-radius: 6px;
+    padding: 12px 18px;
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.stat b {
+    display: block;
+    font-size: 20px;
+    color: #7b1f2e;
+    margin-top: 4px;
+}
+
+.menu {
+    background: #7b1f2e;
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.menu a {
+    color: #ffffff;
+    margin-right: 14px;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+    body {
+        margin: 12px;
+    }
+
+    .section {
+        padding: 12px;
+        overflow-x: auto;
+    }
+
+    input, select {
+        max-width: 100%;
+    }
+}
