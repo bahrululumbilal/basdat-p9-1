@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: basdat-p9-1
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /index.php
+    envVars:
+      - key: DATABASE_URL
+        sync: false

@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: kedai-amak-paris
+    name: basdat-p9-1
     runtime: docker
     plan: free
     healthCheckPath: /index.php
