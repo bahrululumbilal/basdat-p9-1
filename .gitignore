@@ -3,6 +3,12 @@
 .env.*
 !.env.example
 
+# Dokumen tugas yang tidak disertakan di repository
+/Instruksi tugas dari dosen/
+/Pengerjaan kelompokku/
+/*.docx
+/*.pdf
+
 # Metadata Git (termasuk repo bersarang)
 .git/
 **/.git/

@@ -7,8 +7,8 @@
 ## 2. Deskripsi Aplikasi
 
 Aplikasi web untuk mencatat penjualan dan pembayaran pada Kadai Amak Paris.
-Source code aplikasi ada di direktori `Website CRUD Fase 4/`. Repository ini
-juga menyimpan dokumen tugas Fase 1 sampai Fase 4 yang dikerjakan kelompok.
+Repository ini berfokus pada source code aplikasi yang ada di direktori
+`Website CRUD Fase 4/`. Dokumen pendukung tugas tidak disertakan di sini.
 
 ## 3. Tujuan Pembuatan
 
@@ -44,26 +44,22 @@ mission objectives (Fase 3), hingga membuat aplikasi CRUD berbasis web
 
 ```
 .
-├── Instruksi tugas dari dosen/     PDF tugas Fase 1–4
-├── Pengerjaan kelompokku/          PDF laporan kelompok Fase 1–3
-├── Website CRUD Fase 4/
-│   ├── assets/style.css            Tampilan (CSS)
-│   ├── config/db.php               Koneksi PostgreSQL
-│   ├── config/fungsi.php           Fungsi bantu (e, buatId, rupiah, pesan)
-│   ├── layout/                     Header dan footer
-│   ├── menu/                       CRUD menu
-│   ├── pelanggan/                  Daftar pelanggan (read only)
-│   ├── pegawai/                    CRUD pegawai
-│   ├── pesanan/                    CRUD pesanan, detail, bayar, batal
-│   ├── laporan/                    Query laporan
-│   ├── database/*.sql              Skema dan data contoh
-│   ├── docs/                       Panduan, catatan teknis, screenshot
-│   ├── .env.example                Contoh konfigurasi environment
-│   ├── Dockerfile                  Container PHP + Apache
-│   ├── render.yaml                 Konfigurasi Render (opsional)
-│   └── index.php                   Entry point / beranda
-├── Dokumentasi Percakapan dan Rencana Proyek.docx
-└── Sistem Basis Data Transaksi UMKM Kadai Amak Paris.pdf
+└── Website CRUD Fase 4/
+    ├── assets/style.css            Tampilan (CSS)
+    ├── config/db.php               Koneksi PostgreSQL
+    ├── config/fungsi.php           Fungsi bantu (e, buatId, rupiah, pesan)
+    ├── layout/                     Header dan footer
+    ├── menu/                       CRUD menu
+    ├── pelanggan/                  Daftar pelanggan (read only)
+    ├── pegawai/                    CRUD pegawai
+    ├── pesanan/                    CRUD pesanan, detail, bayar, batal
+    ├── laporan/                    Query laporan
+    ├── database/*.sql              Skema dan data contoh
+    ├── docs/                       Panduan, catatan teknis, screenshot
+    ├── .env.example                Contoh konfigurasi environment
+    ├── Dockerfile                  Container PHP + Apache
+    ├── render.yaml                 Konfigurasi Render (opsional)
+    └── index.php                   Entry point / beranda
 ```
 
 ## 7. Persyaratan Instalasi
@@ -131,8 +127,7 @@ CREATE DATABASE kadai_amak_paris_fase4;
 ## 12. Anggota Kelompok
 
 TODO — isi daftar anggota kelompok 1 di sini.
-(Nama anggota tidak tersedia dalam source code; dokumen PDF kelompok ada di
-folder `Pengerjaan kelompokku/`.)
+(Nama anggota tidak tersedia dalam source code yang dipublikasikan.)
 
 ## Catatan Tambahan
 
